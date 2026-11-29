@@ -49,11 +49,11 @@ Type a request after `user:`, and `exit` (or an empty line) to quit. Output is k
 
 ```
 user: what do analysts expect from Apple's earnings today?
-agent: sure [research: web_search, fetch_page]
+agent: [research: web_search, fetch_page]
 agent: Consensus EPS $1.98, revenue $113.3B, reported after the close today. Source: https://...
 
 user: does Meatbar Herzliya have a table for 3 on Thursday at 15:00?
-agent: sure [booking: web_search, fetch_page, browser_open ✗]
+agent:  [booking: web_search, fetch_page, browser_open ✗]
 agent: Meatbar Herzliya books via Tabit, which blocks automated booking: https://tabitisrael.co.il/... or call 09-9546000.
 ```
 
